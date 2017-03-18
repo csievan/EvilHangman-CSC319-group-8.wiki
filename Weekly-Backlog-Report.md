@@ -8,7 +8,7 @@
 - Use Case Diagrams Card is created in Backlog column
 - Activity Diagrams Card is created in Backlog column
 
-![](https://github.com/csievan/EvilHangman-CSC319-group-8/blob/master/Picture/17-03-2017.png)
+![](https://github.com/csievan/EvilHangman-CSC319-group-8/blob/master/Picture/13-03-2017.png)
 --------------------------------------------------------------------------------------------------------------------------
 
 17 March 2017
