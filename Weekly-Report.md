@@ -1,6 +1,7 @@
 # Weekly Report
 
 17 March 2017
+
 We had arranged a 1st meeting in the afternoon. In this meeting we try to scope the project and separate the work.
 Mr. Weitan told me that he will do an Use Case Diagrams and I'm going to do an Activity Diagrams
 ----------------------------------------------------------------------------------------------------------------------------
