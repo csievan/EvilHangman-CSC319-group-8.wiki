@@ -11,7 +11,7 @@ We had arranged a 1st meeting in the afternoon. In this meeting we try to scope 
 
 18 March 2017
 
-- Mr. Heart: Finished create GIT Project and update it, Finished create GIT Wiki, Upload the GIT Project picture to put it in 1st Weekly Backlog Report, Finished 1st Weekly Report, and Finished 1st Weekly Backlog Report
+- Mr. Heart: Finished create GIT Project and update it, Finished create GIT Wiki, Created new feature_AddPicture branch to  upload the GIT Project picture to put it in 1st Weekly Backlog Report, Marged feature_AddPicture branch and master branch together, Finished 1st Weekly Report, and Finished 1st Weekly Backlog Report
 - Mr. Weitan: Doing Use Case Diagrams
 - Mr. Tum: Doing Activity Diagrams
 
