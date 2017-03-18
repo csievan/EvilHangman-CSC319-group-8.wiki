@@ -1,0 +1,19 @@
+# 1st Weekly Report
+
+17 March 2017
+
+- Mr. Heart: Meeting, Planing, and Doing Activity Diagrams
+- Mr. Weitan: Created repository, Invited all group member to join this repository, Upload some startup files, Meeting, Planing, and Doing Use Case Diagrams
+- Mr. Tum: Meeting and Planing
+
+We had arranged a 1st meeting in the afternoon. In this meeting we try to scope the project, planing and separate the work. Mr. Weitan told me (Mr. Heart) that he will do an Use Case Diagrams and I (Mr. Heart) going to do an Activity Diagrams
+--------------------------------------------------------------------------------------------------------------------------
+
+18 March 2017
+
+- Mr. Heart: Finished create GIT Project and update it, Finished create GIT Wiki, Upload the GIT Project picture to put it in 1st Weekly Backlog Report, Finished 1st Weekly Report, and Finished 1st Weekly Backlog Report
+- Mr. Weitan: Doing Use Case Diagrams
+- Mr. Tum: Doing Activity Diagrams
+
+I (Mr. Heart) have talked Mr. Santiphap about this project and he explain it to me that we must submit a Report and Backlog Report (Git Wiki) every week. I (Mr. Heart) talked to Mr. Tum to take care Activity Diagrams for me and change my responsibility to Git Project and Report and Backlog Report (Git Wiki).
+--------------------------------------------------------------------------------------------------------------------------
