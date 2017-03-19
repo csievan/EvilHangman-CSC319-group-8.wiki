@@ -17,3 +17,10 @@ We had arranged a 1st meeting in the afternoon. In this meeting we try to scope 
 
 I (Mr. Heart) have talked Mr. Santiphap about this project and he explain it to me that we must submit a Report and Backlog Report (Git Wiki) every week. I (Mr. Heart) talked to Mr. Tum to take care Activity Diagrams for me and change my responsibility to Git Project and Report and Backlog Report (Git Wiki).
 --------------------------------------------------------------------------------------------------------------------------
+
+19 March 2017
+
+- Mr. Weitan finished Use Case Diagrams and Created new branch (feature_add-use-case) to upload the Use Case Diagrams original file (Astah file) and Use Case Diagrams.
+- Mr. Heart Check Use Case Diagrams and marge feature_add-use-case to master and Updated 1st Weekly Report and 1st Weekly Backlog Report (GIT Wiki).
+- Mr. Tum Working on Activity Diagrams.
+--------------------------------------------------------------------------------------------------------------------------
