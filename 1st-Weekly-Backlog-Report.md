@@ -36,3 +36,11 @@
 
 ![](https://github.com/csievan/EvilHangman-CSC319-group-8/blob/master/Picture/18-03-2017-3.png)
 --------------------------------------------------------------------------------------------------------------------------
+
+19 March 2017
+
+- Update GIT Wiki card added in Doing column and will stay in it until the end of this project
+- Use Case Diagrams card moved from Doing column to Complete column
+
+![](https://github.com/csievan/EvilHangman-CSC319-group-8/blob/master/Picture/19-03-2017.png)
+--------------------------------------------------------------------------------------------------------------------------
