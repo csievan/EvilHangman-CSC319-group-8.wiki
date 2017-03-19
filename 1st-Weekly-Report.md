@@ -21,6 +21,6 @@ I (Mr. Heart) have talked Mr. Santiphap about this project and he explain it to 
 19 March 2017
 
 - Mr. Weitan finished Use Case Diagrams and Created new branch (feature_add-use-case) to upload the Use Case Diagrams original file (Astah file) and Use Case Diagrams.
-- Mr. Heart Check Use Case Diagrams and marge feature_add-use-case to master and Updated 1st Weekly Report and 1st Weekly Backlog Report (GIT Wiki).
+- Mr. Heart Check Use Case Diagrams and marge feature_add-use-case to master, Updated 1st Weekly Report and 1st Weekly Backlog Report (GIT Wiki), Update GIT project, and Created GIT Wiki to show Use Case Diagrams.
 - Mr. Tum Working on Activity Diagrams.
 --------------------------------------------------------------------------------------------------------------------------
