@@ -21,12 +21,8 @@
 - 1st Weekly Report card is created in Backlog column
 - 1st Weekly Backlog card is created in Backlog column
 - 1st Meeting Card is card moved from Doing column to Complete column
-
-
 - 1st Weekly Report card is moved from Backlog column to Doing column
 - 1st Weekly Backlog Report Card is moved from Backlog column to Doing column
-
-
 - 1st Weekly Report card is moved from Doing column to Complete column
 - 1st Weekly Backlog Report Card is moved from Doing column to Complete column
 
