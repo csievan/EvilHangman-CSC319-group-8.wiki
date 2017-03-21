@@ -2,7 +2,7 @@
 
 Burndownchart
 
-https://github.com/csievan/EvilHangman-CSC319-group-8/blob/master/Burndownchart.PNG
+![](https://github.com/csievan/EvilHangman-CSC319-group-8/blob/master/Burndownchart.PNG)
 
 13 March 2017
 
