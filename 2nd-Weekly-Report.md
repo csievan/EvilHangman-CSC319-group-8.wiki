@@ -9,6 +9,6 @@
 
 21 March 2017
 
--Mr. Heart Created the 1st Weekly Burndownchart, Created feature_AddBurndownchart brunch to upload the 1st Weekly Burndownchart into it and Merge it to the master brunch, and Fixed the 1st Weekly Backlog Report (Add Burndownchart)
+- Mr. Heart Created the 1st Weekly Burndownchart, Created feature_AddBurndownchart brunch to upload the 1st Weekly Burndownchart into it and Merge it to the master brunch, and Fixed the 1st Weekly Backlog Report (Add Burndownchart)
 - Mr. Weitan Doing Class Diagrams and Sequence Diagrams.
 --------------------------------------------------------------------------------------------------------------------------
