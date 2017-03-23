@@ -11,3 +11,4 @@
 
 - Class Diagrams card is moved from Doing column to Complete column
 - Sequence Diagrams card is moved from Doing column to Complete column
+----------------------------------------------------------------------------------------------------------------------------
