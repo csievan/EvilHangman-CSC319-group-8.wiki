@@ -26,5 +26,5 @@
 
 25 March 2017
 
-- Mr. Heart Added Burndownchart to 2nd Weekly Backlog Report.
+- Mr. Heart Created and Added Burndownchart to 2nd Weekly Backlog Report.
 --------------------------------------------------------------------------------------------------------------------------
