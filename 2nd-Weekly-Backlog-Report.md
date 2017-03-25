@@ -1,5 +1,9 @@
 # 2nd Weekly Backlog Report
 
+2nd Burndownchart
+
+![](https://github.com/csievan/EvilHangman-CSC319-group-8/blob/master/2nd%20Burndownchart.jpg)
+
 20 March 2017
 
 - Activity Diagrams card is moved from Doing column to Complete column
