@@ -26,5 +26,5 @@
 
 25 March 2017
 
-- Mr. Heart Created and Added Burndownchart to 2nd Weekly Backlog Report.
+- Mr. Heart Created the 2nd Weekly Burndownchart, Used feature_AddBurndownchart brunch to upload the 2nd Weekly Burndownchart into it and Merge it to the master brunch, and Added it to 2nd Weekly Backlog Report.
 --------------------------------------------------------------------------------------------------------------------------
