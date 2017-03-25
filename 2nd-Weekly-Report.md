@@ -23,3 +23,8 @@
 
 - Mr. Heart Updated 2nd Weekly Report and 2nd Weekly Backlog Report (GIT Wiki) and Updated GIT Project.
 --------------------------------------------------------------------------------------------------------------------------
+
+25 March 2017
+
+- Mr. Heart Added Burndownchart to 2nd Weekly Backlog Report.
+--------------------------------------------------------------------------------------------------------------------------
