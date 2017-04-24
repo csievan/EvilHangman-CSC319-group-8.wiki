@@ -3,5 +3,5 @@
 Someday in this week
 
 - CSC105 started walk-through the start up code and began add some code into it.
-- CSC201 are traveling around and relaxing
+- CSC201 are traveling around or relaxing at home
 ----------------------------------------------------------------------------------------------------------------------------
