@@ -1,5 +1,9 @@
 # Weekly Backlog Report 07 [24 Apr to 30 Apr]
 
+7th Burndown Chart
+
+![](https://github.com/csievan/EvilHangman-CSC319-group-8/blob/master/7th%20Burndown%20Chart.PNG)
+
 24 Apr 2017
 
 - 3rd Weekly report card is add to Doing column.
